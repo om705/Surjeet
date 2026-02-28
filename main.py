@@ -7,10 +7,10 @@ from pyrogram import Client, filters
 from pyrogram.types import Message
 
 # ========= CONFIG =========
-API_ID = 123456
-API_HASH = "YOUR_API_HASH"
-BOT_TOKEN = "YOUR_BOT_TOKEN"
-OWNER_ID = 123456789
+API_ID = 22114233
+API_HASH = "d7abcec5c967414fadb1d438fa05ebea"
+BOT_TOKEN = "8742530998:AAFL24hIz5GzRHpJDwzGt9uaK4EXDClB0Ys"
+OWNER_ID = 1403488629
 CREDIT = "Surjeet Bot"
 # ==========================
 
